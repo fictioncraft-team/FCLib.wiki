@@ -48,3 +48,14 @@ Other than SimpleItemProvider, In FCLib (without any other mod's expansion), the
     "type": "Fluid"
 }
 ```
+
+Tip: You can use `*modid` for the name property to include all the objects from the given modid. eg:
+```json
+{
+    "amount": 1000,
+    "nbt": "",
+    "name": "*minecraft",
+    "isTag": false,
+    "type": "Fluid"
+}```
+will select all the fluids in minecraft
