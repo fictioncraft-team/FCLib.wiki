@@ -16,7 +16,8 @@ It will tell the mod that this is an Item with the registry name of "minecraft:b
 
 All ObjectProviders contain a String property named `name`, used to determine the registry name of given object. An String property named `type`, to determine the type of object the given object is. Lastly a boolean property named `isTag` to determine if the giving name is a #tag or a registry name.
 
-In FCLib (without any other mod's expansion), there is a few Object Providers.
+Other than SimpleItemProvider, In FCLib (without any other mod's expansion), there is a few Object Providers.
+
 **SimpleBlockProvider**: 
 ```json
 {
@@ -25,5 +26,25 @@ In FCLib (without any other mod's expansion), there is a few Object Providers.
     "name": "minecraft:diamond_ore",
     "isTag": false,
     "type": "Block"
+}
+```
+
+**SimpleEntityProvider**:
+```json
+{
+    "name": "minecraft:enderman",
+    "isTag": false,
+    "type": "Entity"
+}
+```
+
+**SimpleFluidProvider**:
+```json
+{
+    "amount": 1000,
+    "nbt": "",
+    "name": "minecraft:lava",
+    "isTag": false,
+    "type": "Fluid"
 }
 ```
