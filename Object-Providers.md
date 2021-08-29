@@ -3,7 +3,7 @@
 In FCLib Json config, we have Object Providers. Similar to IItemStack for ItemStack in Crafttweaker. Object Providers are used to represent Java Objects in Minecraft in JSON. 
 
 For example. By default, We have SimpleItemProvider to represent ItemStack. It would look something like this in JSON
-`json
+``json
 {
     "amount": 1,
     "nbt": "",
@@ -11,4 +11,4 @@ For example. By default, We have SimpleItemProvider to represent ItemStack. It w
     "isTag": false,
     "type": "Item"
 }
-`
+``
