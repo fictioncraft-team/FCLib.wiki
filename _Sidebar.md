@@ -1,6 +1,6 @@
 [[Home]]
 
 ### For Pack Developers
-### **1. Basics**
+# **1. Basics**
  * [[Objects|Objects]]
  * [[Commands|Commands]]
