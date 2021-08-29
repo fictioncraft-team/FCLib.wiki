@@ -14,4 +14,4 @@ For example. By default, We have SimpleItemProvider to represent ItemStack. It w
 ```
 It will tell the mod that this is an Item with the registry name of "minecraft:bow" and it does not have any NBT.
 
-All ObjectProviders contain a String property named "name", used to determine the registry name of given object. An String property named "type", to determine the type of object the given object is. Lastly a boolean property named "isTag" to determine if the giving name is a #tag or a registry name.
+All ObjectProviders contain a String property named `name`, used to determine the registry name of given object. An String property named `type`, to determine the type of object the given object is. Lastly a boolean property named `isTag` to determine if the giving name is a #tag or a registry name.
