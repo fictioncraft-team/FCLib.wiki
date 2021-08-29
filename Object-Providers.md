@@ -49,9 +49,6 @@ Other than SimpleItemProvider, In FCLib (without any other mod's expansion), the
 }
 ```
 
-
-
-
 Tip: You can use `*modid` for the name property to include all the objects from the given modid. eg:
 ```json
 {
