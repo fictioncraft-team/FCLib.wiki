@@ -2,5 +2,5 @@
 
 # For Pack Developers
 ### **1. Basics**
- * [[Objects|Objects]]
+ * [[Object Providers|Object-Providers]]
  * [[Commands|Commands]]
