@@ -2,7 +2,10 @@
 
 In FCLib Json config, we have Object Providers. Similar to IItemStack for ItemStack in Crafttweaker. Object Providers are used to represent Java Objects in Minecraft in JSON. 
 
-For example. By default, We have **SimpleItemProvider** to represent ItemStack. It would look something like this in JSON
+
+***
+
+* For example. By default, We have **SimpleItemProvider** to represent ItemStack. It would look something like this in JSON
 ```json
 {
     "amount": 1,
@@ -18,7 +21,9 @@ All ObjectProviders contain a String property named `name`, used to determine th
 
 Other than SimpleItemProvider, In FCLib (without any other mod's expansion), there is a few Object Providers.
 
-**SimpleBlockProvider**: 
+***
+
+* **SimpleBlockProvider**: 
 ```json
 {
     "hasTE": false,
@@ -29,7 +34,9 @@ Other than SimpleItemProvider, In FCLib (without any other mod's expansion), the
 }
 ```
 
-**SimpleEntityProvider**:
+***
+
+* **SimpleEntityProvider**:
 ```json
 {
     "name": "minecraft:enderman",
@@ -38,7 +45,9 @@ Other than SimpleItemProvider, In FCLib (without any other mod's expansion), the
 }
 ```
 
-**SimpleFluidProvider**:
+***
+
+* **SimpleFluidProvider**:
 ```json
 {
     "amount": 1000,
@@ -49,6 +58,9 @@ Other than SimpleItemProvider, In FCLib (without any other mod's expansion), the
 }
 ```
 
+***
+
+* Tip
 Tip: You can use `*modid` for the name property to include all the objects from the given modid. eg:
 ```json
 {
