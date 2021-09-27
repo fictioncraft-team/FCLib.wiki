@@ -5,7 +5,7 @@ In FCLib Json config, we have Object Providers. Similar to IItemStack for ItemSt
 
 ***
 
-* For example. By default, We have **SimpleItemProvider** to represent ItemStack. It would look something like this in JSON
+For example. By default, We have **SimpleItemProvider** to represent ItemStack. It would look something like this in JSON
 ```json
 {
     "amount": 1,
