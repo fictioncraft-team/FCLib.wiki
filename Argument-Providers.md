@@ -18,5 +18,8 @@ This is an example of the `SimpleGiveItemArg`
 ```
 
 As you can see there, this argument wraps around the SimpleItemObjectProvider, gives it a meaning.
-`argumentType` is the type of this argument (string)
+`argumentType` is the type of this argument (string) 
+
+Note, The ones starting with E_ means it is an `effect argument`. The ones that starts with a C_ is a `conditional argument`
+
 In this case, `item` is an `SimpleItemProvider` indicates the item to give. `chance` is the chance of giving the item (int). `dropToGround` indicates whether the item should drop on the ground, or directly into the player's inventory.
